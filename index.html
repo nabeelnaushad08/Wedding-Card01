@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aanya &amp; Vihaan | We're Getting Married</title>
+<meta name="description" content="Join us in celebrating the wedding of Aanya & Vihaan">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Marcellus&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Loader -->
+<div id="loader">
+  <div class="loader-inner">
+    <div class="loader-monogram">A&amp;V</div>
+    <div class="loader-bar"><span></span></div>
+  </div>
+</div>
+
+<!-- Floating petals canvas layer -->
+<div class="petals" id="petals" aria-hidden="true"></div>
+
+<!-- Audio toggle -->
+<button id="musicToggle" class="music-toggle" aria-label="Toggle music">
+  <span class="music-icon">♪</span>
+</button>
+<audio id="bgMusic" loop preload="none">
+  <source src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_1c4ba9b40e.mp3" type="audio/mpeg">
+</audio>
+
+<!-- Progress + nav dots -->
+<div class="scroll-progress"><div id="progressBar"></div></div>
+<nav class="dot-nav" id="dotNav">
+  <a href="#hero" class="dot active" data-label="Home"></a>
+  <a href="#story" class="dot" data-label="Our Story"></a>
+  <a href="#details" class="dot" data-label="Details"></a>
+  <a href="#gallery" class="dot" data-label="Gallery"></a>
+  <a href="#rsvp" class="dot" data-label="RSVP"></a>
+</nav>
+
+<!-- HERO -->
+<section id="hero" class="section hero">
+  <div class="hero-bg"></div>
+  <div class="hero-overlay"></div>
+  <div class="ornament ornament-top" data-aos="fade-down"></div>
+  <div class="hero-content">
+    <p class="kicker reveal" data-aos>The Wedding Of</p>
+    <h1 class="hero-names reveal" data-aos>
+      <span class="name">Aanya</span>
+      <span class="amp">&amp;</span>
+      <span class="name">Vihaan</span>
+    </h1>
+    <p class="hero-date reveal" data-aos>14 · 02 · 2027 &nbsp;—&nbsp; Udaipur, Rajasthan</p>
+    <div class="hero-cta reveal" data-aos>
+      <a href="#rsvp" class="btn btn-primary">Celebrate With Us</a>
+    </div>
+  </div>
+  <div class="scroll-cue">
+    <span>Scroll</span>
+    <div class="mouse"><span></span></div>
+  </div>
+  <div class="ornament ornament-bottom"></div>
+</section>
+
+<!-- INTRO QUOTE -->
+<section class="section quote-section">
+  <div class="quote-leaf left"></div>
+  <div class="quote-leaf right"></div>
+  <blockquote class="quote-text" data-aos>
+    “Two souls, one heart, one beautiful journey beginning together —
+    woven by love, blessed by family.”
+  </blockquote>
+  <p class="quote-sub" data-aos>With hearts full of joy, together with our families,
+    we invite you to share in our happiness as we begin our forever.</p>
+</section>
+
+<!-- COUNTDOWN -->
+<section class="section countdown-section">
+  <h2 class="section-title" data-aos>Counting Down To Forever</h2>
+  <div class="countdown" id="countdown" data-aos>
+    <div class="cd-box"><span id="cd-days">00</span><small>Days</small></div>
+    <div class="cd-box"><span id="cd-hours">00</span><small>Hours</small></div>
+    <div class="cd-box"><span id="cd-mins">00</span><small>Minutes</small></div>
+    <div class="cd-box"><span id="cd-secs">00</span><small>Seconds</small></div>
+  </div>
+</section>
+
+<!-- OUR STORY -->
+<section id="story" class="section story-section">
+  <h2 class="section-title" data-aos>Our Story</h2>
+  <p class="section-sub" data-aos>Every love story is beautiful, but ours is our favourite.</p>
+
+  <div class="timeline">
+    <div class="tl-item left" data-aos>
+      <div class="tl-card">
+        <span class="tl-year">2019</span>
+        <h3>First Glance</h3>
+        <p>A chance meeting at a friend's reception turned into hours of conversation that neither of us wanted to end.</p>
+      </div>
+    </div>
+    <div class="tl-item right" data-aos>
+      <div class="tl-card">
+        <span class="tl-year">2021</span>
+        <h3>Falling In Love</h3>
+        <p>Coffee dates turned to long drives, long drives turned to forever plans — we knew we'd found our person.</p>
+      </div>
+    </div>
+    <div class="tl-item left" data-aos>
+      <div class="tl-card">
+        <span class="tl-year">2024</span>
+        <h3>The Proposal</h3>
+        <p>Under a sky full of stars in the hills of Udaipur, Vihaan asked the question — and Aanya said yes, of course.</p>
+      </div>
+    </div>
+    <div class="tl-item right" data-aos>
+      <div class="tl-card">
+        <span class="tl-year">2027</span>
+        <h3>Happily Ever After</h3>
+        <p>Now, surrounded by everyone we love, we begin the most beautiful chapter of our story — together, always.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EVENT DETAILS -->
+<section id="details" class="section details-section">
+  <h2 class="section-title light" data-aos>Wedding Events</h2>
+  <p class="section-sub light" data-aos>You are lovingly invited to all our celebrations</p>
+
+  <div class="events-grid">
+    <div class="event-card" data-aos>
+      <div class="event-icon">🪔</div>
+      <h3>Mehendi &amp; Sangeet</h3>
+      <p class="event-date">12th February 2027 · 5:00 PM</p>
+      <p class="event-venue">The Garden Pavilion, Udaipur</p>
+      <a class="btn btn-outline" href="#" data-map>View on Map</a>
+    </div>
+    <div class="event-card featured" data-aos>
+      <div class="event-icon">💍</div>
+      <h3>Wedding Ceremony</h3>
+      <p class="event-date">14th February 2027 · 7:00 PM</p>
+      <p class="event-venue">Lake Palace Lawns, Udaipur</p>
+      <a class="btn btn-outline" href="#" data-map>View on Map</a>
+    </div>
+    <div class="event-card" data-aos>
+      <div class="event-icon">🥂</div>
+      <h3>Reception</h3>
+      <p class="event-date">15th February 2027 · 8:00 PM</p>
+      <p class="event-venue">Grand Ballroom, City Resort</p>
+      <a class="btn btn-outline" href="#" data-map>View on Map</a>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery" class="section gallery-section">
+  <h2 class="section-title" data-aos>Moments We Treasure</h2>
+  <p class="section-sub" data-aos>A few frames from our journey together</p>
+  <div class="gallery-grid">
+    <div class="g-item span2" data-aos><img loading="lazy" src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=900&q=60" alt="Couple portrait"></div>
+    <div class="g-item" data-aos><img loading="lazy" src="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?w=600&q=60" alt="Wedding rings"></div>
+    <div class="g-item" data-aos><img loading="lazy" src="https://images.unsplash.com/photo-1583939003579-730e3918a45a?w=600&q=60" alt="Couple laughing"></div>
+    <div class="g-item" data-aos><img loading="lazy" src="https://images.unsplash.com/photo-1606800052052-a08af7148866?w=600&q=60" alt="Holding hands"></div>
+    <div class="g-item span2" data-aos><img loading="lazy" src="https://images.unsplash.com/photo-1519741497674-611481863552?w=900&q=60" alt="Wedding venue decor"></div>
+  </div>
+</section>
+
+<!-- RSVP -->
+<section id="rsvp" class="section rsvp-section">
+  <div class="ornament ornament-top small"></div>
+  <h2 class="section-title" data-aos>Will You Join Us?</h2>
+  <p class="section-sub" data-aos>Kindly RSVP by 1st January 2027</p>
+
+  <form class="rsvp-form" id="rsvpForm" data-aos>
+    <div class="form-row">
+      <input type="text" name="name" placeholder="Your Full Name" required>
+    </div>
+    <div class="form-row two-col">
+      <input type="email" name="email" placeholder="Email Address" required>
+      <input type="tel" name="phone" placeholder="Phone Number">
+    </div>
+    <div class="form-row two-col">
+      <select name="attending" required>
+        <option value="" disabled selected>Will you attend?</option>
+        <option value="yes">Joyfully Accepts</option>
+        <option value="no">Regretfully Declines</option>
+      </select>
+      <input type="number" name="guests" min="0" max="5" placeholder="Number of Guests">
+    </div>
+    <div class="form-row">
+      <textarea name="message" rows="3" placeholder="A wish for the couple (optional)"></textarea>
+    </div>
+    <button type="submit" class="btn btn-primary full">Send RSVP</button>
+    <p class="form-success" id="formSuccess">💌 Thank you! Your RSVP has been received.</p>
+  </form>
+</section>
+
+<!-- FOOTER -->
+<footer class="section footer-section">
+  <div class="footer-monogram">A&amp;V</div>
+  <p class="footer-text">With love and gratitude, thank you for being part of our story.</p>
+  <p class="footer-date">14 . 02 . 2027</p>
+  <div class="footer-line"></div>
+  <p class="footer-credit">Made with love for Aanya &amp; Vihaan</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
