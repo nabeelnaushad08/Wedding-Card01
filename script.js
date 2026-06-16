@@ -132,19 +132,32 @@ function startPetals() {
   }, 2600);
 }
 
-/* ===== MUSIC TOGGLE ===== */
+/* ===== MUSIC TOGGLE: play wedding tune, then mute / unmute ===== */
 const musicBtn = document.getElementById('musicToggle');
+const musicIcon = musicBtn.querySelector('.music-icon');
 const bgMusic = document.getElementById('bgMusic');
-let isPlaying = false;
+let started = false;
+
+function setMusicUI(muted) {
+  musicIcon.textContent = muted ? '🔇' : '♪';
+  musicBtn.classList.toggle('playing', !muted);
+  musicBtn.classList.toggle('muted', muted);
+  const label = muted ? 'Unmute wedding tune' : 'Mute wedding tune';
+  musicBtn.setAttribute('aria-label', label);
+  musicBtn.title = label;
+}
+
 musicBtn.addEventListener('click', () => {
-  if (isPlaying) {
-    bgMusic.pause();
-    musicBtn.classList.remove('playing');
-  } else {
+  if (!started) {
+    started = true;
+    bgMusic.muted = false;
+    bgMusic.volume = 0.7;
     bgMusic.play().catch(() => {});
-    musicBtn.classList.add('playing');
+    setMusicUI(false);
+    return;
   }
-  isPlaying = !isPlaying;
+  bgMusic.muted = !bgMusic.muted;
+  setMusicUI(bgMusic.muted);
 });
 
 /* ===== COUNTDOWN TIMER ===== */
